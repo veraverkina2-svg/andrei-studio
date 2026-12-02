@@ -8,7 +8,6 @@
 <meta property="og:title" content="Hana Hair Nha Trang">
 <meta property="og:image" content="media/poster.jpg">
 <title>Hana Hair Nha Trang</title>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap&subset=cyrillic,vietnamese">
@@ -134,6 +133,13 @@ details.pl[open] summary::after{content:"–"}
 .gal a.ig{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;text-decoration:none;padding:22px;min-height:260px;border-radius:20px;background:var(--accent);color:var(--accent-ink)}
 .gal a.ig b{font-family:var(--font-display);font-size:24px;line-height:1.15}
 
+/* works */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.works a{display:block;border-radius:18px;overflow:hidden;aspect-ratio:3/4;background:var(--rose)}
+.works img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.works a:hover img{transform:scale(1.04)}
+@media (max-width:560px){.works{gap:8px}.works a{border-radius:12px}}
+@media (prefers-reduced-motion:reduce){.works img{transition:none}}
 /* reviews */
 .rev{display:grid;grid-template-columns:260px 1fr;gap:28px}
 @media (max-width:860px){.rev{grid-template-columns:1fr}}
@@ -201,6 +207,7 @@ footer.foot{color:#fff;opacity:.92;font-size:13px;padding:28px 0 12px;text-align
   <nav class="menu">
     <a href="#services" data-i18n="nav_services"></a>
     <a href="#why" data-i18n="nav_why"></a>
+    <a href="#works" data-i18n="nav_works"></a>
     <a href="#gallery" data-i18n="nav_gallery"></a>
     <a href="#reviews" data-i18n="nav_reviews"></a>
     <a href="#contact" data-i18n="nav_contact"></a>
@@ -252,6 +259,22 @@ footer.foot{color:#fff;opacity:.92;font-size:13px;padding:28px 0 12px;text-align
       <div><b>5,0</b><p data-i18n="w2"></p></div>
       <div><b>3</b><p data-i18n="w3"></p></div>
     </div>
+  </section>
+
+  <section class="panel" id="works">
+    <div class="sec-head"><span class="tag" data-i18n="nav_works"></span><h2 data-i18n="wk_title"></h2><p data-i18n="wk_sub"></p></div>
+    <div class="works">
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w1.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w2.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w3.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w4.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w5.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w6.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w7.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w8.jpg" alt="Hana Hair" loading="lazy"></a>
+      <a href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><img src="media/w9.jpg" alt="Hana Hair" loading="lazy"></a>
+    </div>
+    <p style="margin-top:24px"><a class="btn ghost sm" style="color:var(--ink)" href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener" data-i18n="wk_cta"></a></p>
   </section>
 
   <section class="panel" id="gallery">
@@ -327,7 +350,7 @@ footer.foot{color:#fff;opacity:.92;font-size:13px;padding:28px 0 12px;text-align
 <script>
 const DM = 'https://ig.me/m/hana_hair_nha_trang_';
 const I = {
-ru:{nav_services:'Услуги и цены',nav_why:'О салоне',nav_gallery:'Салон',nav_reviews:'Отзывы',nav_contact:'Контакты',book:'Записаться',
+ru:{nav_services:'Услуги и цены',nav_works:'Работы',wk_title:'Работы наших мастеров',wk_sub:'Образы гостей Hana Hair из нашего Instagram.',wk_cta:'Больше работ в Instagram',nav_why:'О салоне',nav_gallery:'Салон',nav_reviews:'Отзывы',nav_contact:'Контакты',book:'Записаться',
  eyebrow:'Парикмахерская · Нячанг',h1:'Волосы, которые хочется показывать',
  lead:'Стрижки, окрашивание, завивка, восстановление и наращивание. Консультация мастера входит в каждый комбо.',
  cta_dm:'Записаться в Instagram',cta_price:'Узнать стоимость',chip:'5,0 · 676 отзывов в Google',
@@ -336,7 +359,7 @@ ru:{nav_services:'Услуги и цены',nav_why:'О салоне',nav_galler
  pl_title:'Полный прайс-лист',w_title:'Одна сеть, один стандарт',
  w1:'11 салонов Hana Hair по Вьетнаму: Ханой, Хайфон, Дананг, Нячанг, Сайгон, Тхудык, Бинзыонг.',
  w2:'Средняя оценка в Google Maps по 676 отзывам.',w3:'Три линии материалов на выбор: Япония, Италия, Германия.',
- g_title:'Светлый салон с живыми растениями',g_sub:'Приходите посмотреть. Больше работ мастеров в нашем Instagram.',g_cap1:'Hana Hair, Нячанг',g_cap2:'Интерьер',g_ig:'Работы мастеров до и после',
+ g_title:'Светлый салон с живыми растениями',g_sub:'Приходите посмотреть.',g_cap1:'Hana Hair, Нячанг',g_cap2:'Интерьер',g_ig:'Подписывайтесь на наш Instagram',
  rv_title:'Что говорят гости',rv_count:'676 отзывов в Google Maps',q_title:'Частые вопросы',
  c_title:'Как нас найти',c_addr:'Адрес',c_hours:'Часы работы',c_hours_v:'Ежедневно, закрываемся в 20:00 (по данным Google Maps)',c_social:'Ссылки',c_map:'Открыть в Google Maps',
  f_name:'Ваше имя',f_contact:'Instagram, Zalo, Telegram или телефон',f_svc:'Что хотите сделать',f_submit:'Подготовить заявку',
@@ -368,7 +391,7 @@ ru:{nav_services:'Услуги и цены',nav_why:'О салоне',nav_galler
  reviews:[{n:'eka terina',m:'Местный эксперт · 6 месяцев назад',t:'ходила в салон по рекомендации. все очень понравилось! стилисты профессионалы своего дела плюс очень приятно само отношение в салоне. накормили, напоили. всегда спрашивали все ли хорошо проходит. рекомендую к посещению. цены очень демократичные 🙏 …'},
   {n:'Ninel Danilova',m:'Местный эксперт · месяц назад',t:'Мне сделали стрижку и укладку, очень довольна. Мастера профессиональны и буду рекомендовать на укладки ездить к ним ♡ …'}]},
 
-en:{nav_services:'Services & prices',nav_why:'About',nav_gallery:'Salon',nav_reviews:'Reviews',nav_contact:'Contact',book:'Book',
+en:{nav_services:'Services & prices',nav_works:'Our work',wk_title:'Work by our stylists',wk_sub:'Looks of Hana Hair guests from our Instagram.',wk_cta:'More work on Instagram',nav_why:'About',nav_gallery:'Salon',nav_reviews:'Reviews',nav_contact:'Contact',book:'Book',
  eyebrow:'Hair salon · Nha Trang',h1:'Hair you will want to show off',
  lead:'Cuts, colour, perms, restoration and extensions. A consultation with your stylist is included in every combo.',
  cta_dm:'Book on Instagram',cta_price:'See prices',chip:'5.0 · 676 Google reviews',
@@ -377,7 +400,7 @@ en:{nav_services:'Services & prices',nav_why:'About',nav_gallery:'Salon',nav_rev
  pl_title:'Full price list',w_title:'One network, one standard',
  w1:'11 Hana Hair salons across Vietnam: Hanoi, Hai Phong, Da Nang, Nha Trang, Saigon, Thu Duc, Binh Duong.',
  w2:'Average rating on Google Maps from 676 reviews.',w3:'Three product lines to choose from: Japan, Italy, Germany.',
- g_title:'A bright salon full of living plants',g_sub:'Come and see it. More of our stylists’ work is on Instagram.',g_cap1:'Hana Hair, Nha Trang',g_cap2:'Interior',g_ig:'Before and after, by our stylists',
+ g_title:'A bright salon full of living plants',g_sub:'Come and see it.',g_cap1:'Hana Hair, Nha Trang',g_cap2:'Interior',g_ig:'Follow us on Instagram',
  rv_title:'What our guests say',rv_count:'676 reviews on Google Maps',q_title:'Questions',
  c_title:'Find us',c_addr:'Address',c_hours:'Opening hours',c_hours_v:'Daily, closes at 8:00 pm (per Google Maps)',c_social:'Links',c_map:'Open in Google Maps',
  f_name:'Your name',f_contact:'Instagram, Zalo, Telegram or phone',f_svc:'What would you like',f_submit:'Prepare my request',
@@ -409,7 +432,7 @@ en:{nav_services:'Services & prices',nav_why:'About',nav_gallery:'Salon',nav_rev
  reviews:[{n:'eka terina',m:'Local Guide · 6 months ago',t:'I went to the salon on a recommendation and loved everything! The stylists are real professionals and the atmosphere is very pleasant. They fed us and gave us drinks, and kept asking whether everything was going well. I recommend a visit. Prices are very reasonable 🙏 …'},
   {n:'Ninel Danilova',m:'Local Guide · a month ago',t:'I had a cut and styling and I am very happy. The stylists are professional, and I will recommend going to them for styling ♡ …'}]},
 
-vi:{nav_services:'Dịch vụ & giá',nav_why:'Về Hana',nav_gallery:'Không gian',nav_reviews:'Đánh giá',nav_contact:'Liên hệ',book:'Đặt lịch',
+vi:{nav_services:'Dịch vụ & giá',nav_works:'Tác phẩm',wk_title:'Tác phẩm của stylist Hana',wk_sub:'Những kiểu tóc của khách Hana Hair trên Instagram của salon.',wk_cta:'Xem thêm trên Instagram',nav_why:'Về Hana',nav_gallery:'Không gian',nav_reviews:'Đánh giá',nav_contact:'Liên hệ',book:'Đặt lịch',
  eyebrow:'Salon tóc · Nha Trang',h1:'Mái tóc đáng để khoe',
  lead:'Cắt, nhuộm, uốn, phục hồi và nối tóc. Mỗi combo đều có buổi tư vấn cùng stylist.',
  cta_dm:'Đặt lịch qua Instagram',cta_price:'Xem bảng giá',chip:'5,0 · 676 đánh giá trên Google',
@@ -418,7 +441,7 @@ vi:{nav_services:'Dịch vụ & giá',nav_why:'Về Hana',nav_gallery:'Không gi
  pl_title:'Bảng giá đầy đủ',w_title:'Một hệ thống, một chuẩn chất lượng',
  w1:'11 salon Hana Hair trên khắp Việt Nam: Hà Nội, Hải Phòng, Đà Nẵng, Nha Trang, Sài Gòn, Thủ Đức, Bình Dương.',
  w2:'Điểm trung bình trên Google Maps từ 676 đánh giá.',w3:'Ba dòng sản phẩm để chọn: Nhật, Ý, Đức.',
- g_title:'Salon sáng, nhiều cây xanh',g_sub:'Mời bạn ghé xem. Thêm nhiều mẫu tóc của stylist trên Instagram.',g_cap1:'Hana Hair, Nha Trang',g_cap2:'Không gian',g_ig:'Ảnh trước và sau từ stylist',
+ g_title:'Salon sáng, nhiều cây xanh',g_sub:'Mời bạn ghé xem.',g_cap1:'Hana Hair, Nha Trang',g_cap2:'Không gian',g_ig:'Theo dõi Instagram của chúng tôi',
  rv_title:'Khách nói gì về Hana',rv_count:'676 đánh giá trên Google Maps',q_title:'Câu hỏi thường gặp',
  c_title:'Địa chỉ',c_addr:'Địa chỉ',c_hours:'Giờ mở cửa',c_hours_v:'Hằng ngày, đóng cửa lúc 20:00 (theo Google Maps)',c_social:'Liên kết',c_map:'Mở Google Maps',
  f_name:'Tên của bạn',f_contact:'Instagram, Zalo, Telegram hoặc số điện thoại',f_svc:'Bạn muốn làm gì',f_submit:'Soạn tin đặt lịch',
