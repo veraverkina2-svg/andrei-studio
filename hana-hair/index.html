@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Hana Hair Nha Trang: парикмахерская в Нячанге. Стрижки, окрашивание, завивка, наращивание. Hair salon in Nha Trang. Salon tóc tại Nha Trang.">
+<meta property="og:title" content="Hana Hair Nha Trang">
+<meta property="og:image" content="media/poster.jpg">
+<title>Hana Hair Nha Trang</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap&subset=cyrillic,vietnamese">
+<style>
+/* Layout: fixed muted video behind everything; hero over the veil; every later section is a frosted panel. */
+:root{
+  --bg:#f3ebe6; --ink:#211b1a; --muted:#6c5f5b; --panel:rgba(249,243,239,.92); --panel-solid:#f9f3ef;
+  --line:rgba(33,27,26,.14); --accent:#7a2e36; --accent-ink:#ffffff; --rose:#ead6cd; --sage:#5f7d57;
+  --on-video:#ffffff; --veil:rgba(20,13,12,.58);
+  --font-display:'Playfair Display','Times New Roman',serif; --font-body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#151110; --ink:#f3e9e4; --muted:#b5a49d; --panel:rgba(26,20,19,.9); --panel-solid:#1a1413;
+  --line:rgba(243,233,228,.16); --accent:#e0aba0; --accent-ink:#2a1412; --rose:#3a2a27; --sage:#9bb88f; --veil:rgba(10,6,6,.66); color-scheme:dark; } }
+:root[data-theme="dark"]{
+  --bg:#151110; --ink:#f3e9e4; --muted:#b5a49d; --panel:rgba(26,20,19,.9); --panel-solid:#1a1413;
+  --line:rgba(243,233,228,.16); --accent:#e0aba0; --accent-ink:#2a1412; --rose:#3a2a27; --sage:#9bb88f; --veil:rgba(10,6,6,.66); color-scheme:dark; }
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 84px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--panel-solid)}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1120px;margin-inline:auto}
+
+/* video backdrop */
+.bg{position:fixed;inset:0;z-index:0;background:#2a1f1d}
+.bg video,.bg img{width:100%;height:100%;object-fit:cover;filter:blur(1.5px) saturate(1.05)}
+.bg::after{content:"";position:absolute;inset:0;background:var(--veil)}
+.page{position:relative;z-index:1}
+
+/* header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));
+  padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));
+  background:var(--panel);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;flex-direction:column;line-height:1;text-decoration:none}
+.brand b{font-family:var(--font-display);font-size:26px;letter-spacing:.06em;font-weight:700}
+.brand small{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+nav.menu{display:flex;gap:22px;font-size:14px}
+nav.menu a{text-decoration:none;color:var(--muted)}
+nav.menu a:hover{color:var(--ink)}
+.right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:var(--muted);font:600 12px var(--font-body);letter-spacing:.06em;padding:6px 10px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:999px;padding:13px 24px;
+  font:600 15px var(--font-body);text-decoration:none;cursor:pointer;background:var(--accent);color:var(--accent-ink);transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.sm{padding:9px 18px;font-size:14px}
+@media (max-width:860px){nav.menu{display:none}.right .btn.sm{display:none}}
+
+/* hero */
+.hero{color:var(--on-video);padding-block:clamp(72px,14vw,150px) clamp(64px,10vw,110px)}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;opacity:.9}
+.hero h1{font-size:clamp(40px,8vw,88px);margin:18px 0 20px;max-width:14ch}
+.hero p.lead{max-width:52ch;font-size:clamp(16px,2.2vw,19px);opacity:.95}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .btn{background:#fff;color:#2a1412}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.chip{display:inline-flex;gap:10px;align-items:center;margin-top:32px;padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:999px;font-size:14px;background:rgba(255,255,255,.1);backdrop-filter:blur(6px)}
+.stars{color:#f3c76b;letter-spacing:2px}
+
+/* panels */
+section.panel{background:var(--panel);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:28px;
+  padding:clamp(24px,5vw,56px);margin-bottom:20px;border:1px solid var(--line)}
+.sec-head{max-width:60ch;margin-bottom:32px}
+.sec-head h2{font-size:clamp(28px,4.4vw,44px)}
+.sec-head p{color:var(--muted);margin-top:12px}
+.tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:12px;display:block}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+@media (max-width:860px){.calc{grid-template-columns:1fr}}
+.field{margin-bottom:22px;min-width:0}
+.field>label,.field>.lab{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px;font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{flex:1 1 auto;min-width:0;text-align:left;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:16px;padding:12px 16px;font:500 15px var(--font-body);cursor:pointer}
+.seg button small{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:2px}
+.seg button[aria-pressed="true"]{border-color:var(--accent);background:var(--rose);box-shadow:inset 0 0 0 1px var(--accent)}
+.badge{display:inline-block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.result{background:var(--rose);border-radius:22px;padding:28px;position:sticky;top:96px}
+.result .label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.result .price{font-family:var(--font-display);font-size:clamp(36px,6vw,54px);font-weight:600;margin:8px 0 6px;font-variant-numeric:tabular-nums}
+.result ul{margin:16px 0 22px;padding-left:18px;color:var(--muted);font-size:14px}
+.result .note{font-size:13px;color:var(--muted);margin-bottom:18px}
+.result .btn{width:100%}
+
+/* price list */
+details.pl{border-top:1px solid var(--line);margin-top:32px;padding-top:6px}
+details.pl summary{cursor:pointer;font:600 18px var(--font-display);padding:14px 0;list-style:none;display:flex;justify-content:space-between}
+details.pl summary::after{content:"+";font-size:24px;line-height:1}
+details.pl[open] summary::after{content:"–"}
+.pl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;padding-top:12px}
+.pl-grid h3{font-size:18px;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.row span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500}
+.row span:first-child{min-width:0}
+.tbl{overflow-x:auto}
+.tbl table{border-collapse:collapse;width:100%;min-width:360px;font-size:14px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:8px 6px;text-align:right;border-bottom:1px dashed var(--line)}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.small{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.why div{border:1px solid var(--line);border-radius:20px;padding:22px}
+.why b{display:block;font-family:var(--font-display);font-size:40px;color:var(--accent);line-height:1;margin-bottom:10px}
+.why p{color:var(--muted);font-size:15px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px}
+@media (max-width:860px){.gal{grid-template-columns:1fr 1fr}.gal .big{grid-column:1/-1}}
+.gal figure{margin:0;border-radius:20px;overflow:hidden;position:relative;min-height:260px;background:var(--rose)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:var(--panel-solid);border-radius:999px;font-size:12px;padding:5px 12px}
+.gal a.ig{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;text-decoration:none;padding:22px;min-height:260px;border-radius:20px;background:var(--accent);color:var(--accent-ink)}
+.gal a.ig b{font-family:var(--font-display);font-size:24px;line-height:1.15}
+
+/* reviews */
+.rev{display:grid;grid-template-columns:260px 1fr;gap:28px}
+@media (max-width:860px){.rev{grid-template-columns:1fr}}
+.score{background:var(--rose);border-radius:22px;padding:26px;align-self:start}
+.score .n{font-family:var(--font-display);font-size:64px;line-height:1;font-weight:600}
+.bar{height:6px;border-radius:6px;background:var(--line);margin-top:16px;overflow:hidden}
+.bar i{display:block;height:100%;width:99%;background:#e0a92e}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.cards blockquote{margin:0;border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.cards blockquote p{font-size:15px}
+.cards cite{font-style:normal;font-size:13px;color:var(--muted)}
+.cards cite b{color:var(--ink);display:block;font-size:14px}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;font-weight:600;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);padding-bottom:18px;max-width:70ch}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+@media (max-width:860px){.contact{grid-template-columns:1fr}}
+.info{display:grid;gap:18px;align-content:start}
+.info dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.info dd{margin:4px 0 0;font-size:17px}
+.info .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+form.lead{display:grid;gap:14px;align-content:start}
+form.lead label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:16px var(--font-body);color:var(--ink);background:var(--panel-solid);border:1px solid var(--line);border-radius:14px;padding:13px 14px;width:100%;min-width:0}
+textarea{resize:vertical;min-height:130px}
+.handoff{display:grid;gap:12px}
+.handoff .steps{font-size:14px;color:var(--muted)}
+.handoff .acts{display:flex;flex-wrap:wrap;gap:10px}
+footer.foot{color:#fff;opacity:.92;font-size:13px;padding:28px 0 12px;text-align:center}
+
+/* popup */
+.pop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:rgba(15,9,8,.6);backdrop-filter:blur(4px)}
+.pop[hidden]{display:none}
+.pop .box{position:relative;background:var(--panel-solid);color:var(--ink);border-radius:28px;max-width:460px;width:100%;max-height:calc(100% - 8px);overflow:auto;padding:34px 30px 28px}
+.pop h2{font-size:30px;margin:6px 0 12px}
+.pop .x{position:absolute;right:14px;top:14px;border:0;background:var(--rose);color:var(--ink);width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer}
+.pop .gift{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 20px}
+.pop .gift span{background:var(--rose);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:500}
+.pop p.fine{font-size:12px;color:var(--muted);margin-top:12px}
+
+/* mobile bar */
+.bar-m{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;background:var(--panel-solid);border-top:1px solid var(--line);
+  padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar-m .btn{flex:1;padding:13px 10px}
+@media (max-width:860px){.bar-m{display:flex}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <img id="bgPoster" src="media/poster.jpg" alt="" hidden>
+  <video id="bgVideo" autoplay muted loop playsinline preload="auto" poster="media/poster.jpg"><source src="media/bg.mp4" type="video/mp4"></video>
+</div>
+
+<div class="page">
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Hana Hair"><b>HANA</b><small>Hair · Nha Trang</small></a>
+  <nav class="menu">
+    <a href="#services" data-i18n="nav_services"></a>
+    <a href="#why" data-i18n="nav_why"></a>
+    <a href="#gallery" data-i18n="nav_gallery"></a>
+    <a href="#reviews" data-i18n="nav_reviews"></a>
+    <a href="#contact" data-i18n="nav_contact"></a>
+  </nav>
+  <div class="right">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="vi">VI</button>
+    </div>
+    <a class="btn sm" href="#contact" data-i18n="book"></a>
+  </div>
+</div></header>
+
+<main id="top">
+<div class="wrap">
+  <section class="hero">
+    <span class="eyebrow" data-i18n="eyebrow"></span>
+    <h1 data-i18n="h1"></h1>
+    <p class="lead" data-i18n="lead"></p>
+    <div class="cta">
+      <a class="btn" id="heroDm" href="https://ig.me/m/hana_hair_nha_trang_" target="_blank" rel="noopener" data-i18n="cta_dm"></a>
+      <a class="btn ghost" href="#services" data-i18n="cta_price"></a>
+    </div>
+    <div class="chip"><span class="stars">★★★★★</span><span data-i18n="chip"></span></div>
+  </section>
+
+  <section class="panel" id="services">
+    <div class="sec-head"><span class="tag" data-i18n="nav_services"></span><h2 data-i18n="s_title"></h2><p data-i18n="s_sub"></p></div>
+    <div class="calc">
+      <div>
+        <div class="field"><span class="lab" data-i18n="f_service"></span><div class="seg" id="segService"></div></div>
+        <div class="field"><span class="lab" data-i18n="f_tier"></span><div class="seg" id="segTier"></div></div>
+        <div class="field"><span class="lab" data-i18n="f_len"></span><div class="seg" id="segLen"></div></div>
+      </div>
+      <aside class="result" aria-live="polite">
+        <div class="label" data-i18n="r_label"></div>
+        <div class="price" id="price">—</div>
+        <ul id="incl"></ul>
+        <p class="note" id="rnote"></p>
+        <a class="btn" id="bookThis" href="#contact" data-i18n="r_book"></a>
+      </aside>
+    </div>
+    <details class="pl"><summary data-i18n="pl_title"></summary><div class="pl-grid" id="plGrid"></div></details>
+  </section>
+
+  <section class="panel" id="why">
+    <div class="sec-head"><span class="tag" data-i18n="nav_why"></span><h2 data-i18n="w_title"></h2></div>
+    <div class="why">
+      <div><b>11</b><p data-i18n="w1"></p></div>
+      <div><b>5,0</b><p data-i18n="w2"></p></div>
+      <div><b>3</b><p data-i18n="w3"></p></div>
+    </div>
+  </section>
+
+  <section class="panel" id="gallery">
+    <div class="sec-head"><span class="tag" data-i18n="nav_gallery"></span><h2 data-i18n="g_title"></h2><p data-i18n="g_sub"></p></div>
+    <div class="gal">
+      <figure class="big"><img src="media/interior.jpg" alt="Hana Hair" loading="lazy"><figcaption data-i18n="g_cap1"></figcaption></figure>
+      <figure><img src="media/bust.jpg" alt="" loading="lazy"><figcaption data-i18n="g_cap2"></figcaption></figure>
+      <a class="ig" href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener"><span style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.8">Instagram</span><b data-i18n="g_ig"></b><span>@hana_hair_nha_trang_ →</span></a>
+    </div>
+  </section>
+
+  <section class="panel" id="reviews">
+    <div class="sec-head"><span class="tag" data-i18n="nav_reviews"></span><h2 data-i18n="rv_title"></h2></div>
+    <div class="rev">
+      <div class="score"><div class="n">5,0</div><div class="stars" style="font-size:20px">★★★★★</div><div class="bar"><i></i></div><p class="small" data-i18n="rv_count"></p></div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="panel faq" id="faq">
+    <div class="sec-head"><span class="tag">FAQ</span><h2 data-i18n="q_title"></h2></div>
+    <div id="faqList"></div>
+  </section>
+
+  <section class="panel" id="contact">
+    <div class="sec-head"><span class="tag" data-i18n="nav_contact"></span><h2 data-i18n="c_title"></h2></div>
+    <div class="contact">
+      <dl class="info">
+        <div><dt data-i18n="c_addr"></dt><dd>239 Ngô Gia Tự, Nha Trang, Khánh Hòa<br><span style="color:var(--muted);font-size:14px">Plus Code: 65QP+97</span></dd></div>
+        <div><dt data-i18n="c_hours"></dt><dd data-i18n="c_hours_v"></dd></div>
+        <div><dt data-i18n="c_social"></dt><dd><div class="links">
+          <a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&query=Hana+Hair+Salon+239+Ng%C3%B4+Gia+T%E1%BB%B1+Nha+Trang" target="_blank" rel="noopener" data-i18n="c_map"></a>
+          <a class="btn ghost sm" href="https://www.instagram.com/hana_hair_nha_trang_" target="_blank" rel="noopener">Instagram</a>
+        </div></dd></div>
+      </dl>
+      <form class="lead" id="leadForm" novalidate>
+        <label for="fName"><span data-i18n="f_name"></span><input id="fName" autocomplete="name" required></label>
+        <label for="fContact"><span data-i18n="f_contact"></span><input id="fContact" autocomplete="off" required></label>
+        <label for="fService"><span data-i18n="f_svc"></span><select id="fService"></select></label>
+        <button class="btn" type="submit" data-i18n="f_submit"></button>
+        <p class="small" data-i18n="f_hint"></p>
+        <div class="handoff" id="handoffMain" hidden></div>
+      </form>
+    </div>
+  </section>
+  <footer class="foot"><span data-i18n="foot"></span></footer>
+</div>
+</main>
+</div>
+
+<div class="bar-m">
+  <a class="btn" href="https://ig.me/m/hana_hair_nha_trang_" target="_blank" rel="noopener" data-i18n="bar_dm"></a>
+  <button class="btn ghost" type="button" data-open-popup data-i18n="bar_gift" style="color:var(--ink)"></button>
+</div>
+
+<div class="pop" id="pop" hidden role="dialog" aria-modal="true" aria-labelledby="popT">
+  <div class="box">
+    <button class="x" type="button" id="popX" aria-label="Close">×</button>
+    <span class="tag" data-i18n="p_tag"></span>
+    <h2 id="popT" data-i18n="p_title"></h2>
+    <p data-i18n="p_text"></p>
+    <div class="gift"><span data-i18n="p_g1"></span><span data-i18n="p_g2"></span></div>
+    <form class="lead" id="popForm" novalidate>
+      <label for="pName"><span data-i18n="f_name"></span><input id="pName" autocomplete="name"></label>
+      <label for="pContact"><span data-i18n="f_contact"></span><input id="pContact" autocomplete="off"></label>
+      <button class="btn" type="submit" data-i18n="p_submit"></button>
+      <div class="handoff" id="handoffPop" hidden></div>
+    </form>
+    <p class="fine" data-i18n="p_fine"></p>
+  </div>
+</div>
+
+<script>
+const DM = 'https://ig.me/m/hana_hair_nha_trang_';
+const I = {
+ru:{nav_services:'Услуги и цены',nav_why:'О салоне',nav_gallery:'Салон',nav_reviews:'Отзывы',nav_contact:'Контакты',book:'Записаться',
+ eyebrow:'Парикмахерская · Нячанг',h1:'Волосы, которые хочется показывать',
+ lead:'Стрижки, окрашивание, завивка, восстановление и наращивание. Консультация мастера входит в каждый комбо.',
+ cta_dm:'Записаться в Instagram',cta_price:'Узнать стоимость',chip:'5,0 · 676 отзывов в Google',
+ s_title:'Сколько это стоит',s_sub:'Выберите услугу, линию и длину волос. Точную цену мастер назовёт на консультации.',
+ f_service:'Услуга',f_tier:'Линия материалов',f_len:'Длина волос',r_label:'Ориентировочная цена',r_book:'Записаться на эту услугу',
+ pl_title:'Полный прайс-лист',w_title:'Одна сеть, один стандарт',
+ w1:'11 салонов Hana Hair по Вьетнаму: Ханой, Хайфон, Дананг, Нячанг, Сайгон, Тхудык, Бинзыонг.',
+ w2:'Средняя оценка в Google Maps по 676 отзывам.',w3:'Три линии материалов на выбор: Япония, Италия, Германия.',
+ g_title:'Светлый салон с живыми растениями',g_sub:'Приходите посмотреть. Больше работ мастеров в нашем Instagram.',g_cap1:'Hana Hair, Нячанг',g_cap2:'Интерьер',g_ig:'Работы мастеров до и после',
+ rv_title:'Что говорят гости',rv_count:'676 отзывов в Google Maps',q_title:'Частые вопросы',
+ c_title:'Как нас найти',c_addr:'Адрес',c_hours:'Часы работы',c_hours_v:'Ежедневно, закрываемся в 20:00 (по данным Google Maps)',c_social:'Ссылки',c_map:'Открыть в Google Maps',
+ f_name:'Ваше имя',f_contact:'Instagram, Zalo, Telegram или телефон',f_svc:'Что хотите сделать',f_submit:'Подготовить заявку',
+ f_hint:'Мы подготовим текст заявки и откроем директ салона в Instagram. Останется вставить текст и отправить.',
+ foot:'© Hana Hair Nha Trang · 239 Ngô Gia Tự',bar_dm:'Написать в Instagram',bar_gift:'Подарок',
+ p_tag:'Новым гостям',p_title:'Бесплатная консультация и мини-уход в подарок',p_text:'Оставьте имя и контакт. Мы подготовим сообщение в директ салона, где вас запишут к мастеру.',
+ p_g1:'Консультация мастера',p_g2:'Мини-уход в подарок',p_submit:'Получить подарок',p_fine:'Условия подарка уточняются при записи.',
+ other:'Другое / нужна консультация',
+ msg_main:(n,c,s)=>`Здравствуйте! Меня зовут ${n}. Хочу записаться: ${s}. Мои контакты: ${c}. (заявка с сайта)`,
+ msg_pop:(n,c)=>`Здравствуйте! Меня зовут ${n}. Хочу бесплатную консультацию и мини-уход в подарок. Мои контакты: ${c}. (заявка с сайта)`,
+ h_steps:'Готово. Скопируйте текст и отправьте его в директ Instagram.',h_copy:'Скопировать текст',h_copied:'Скопировано',h_open:'Открыть директ',
+ err:'Укажите имя и контакт.',
+ includes:'Входит: консультация, стрижка, мытьё, нано-уход',
+ hippie:'Хиппи-завивка и «водная волна»: доплата 300 000 ₫',
+ lens:{S:'до подбородка',M:'до лопаток',L:'ниже лопаток'},
+ origin:{Japan:'Япония',Italy:'Италия',Germany:'Германия'},best:'Хит',
+ combos:{c1:'Завивка, выпрямление или окрашивание',c2:'Осветление и окрашивание',c3:'Восстановление волос'},
+ inc:{c1:['Консультация','Стрижка и мытьё','Нано-уход'],c2:['Консультация','Осветление и окрашивание','Стрижка, мытьё, нано-уход'],c3:['Консультация','Восстановление','Стрижка, мытьё, нано-уход']},
+ pl:{cuts:'Дизайнерская стрижка',extra:'Дополнительные услуги',ext:'Наращивание 9D, цена за прядь',
+  cutRows:['Женская стрижка и укладка','Мужская стрижка и укладка','Стрижка чёлки'],
+  extraRows:['Мужское осветление / окрашивание','Сушка и укладка','Прикорневая завивка (объём)','Прикорневое выпрямление','Завивка / филировка чёлки','Мытьё головы','Мытьё нарощенных волос','Baby light','Осветление чёлки','Доплата за балаяж (S / M / L)','Смывка цвета (S / M / L)','Нано-уход отдельно'],
+  cols:['Чёрный 2','Чёрный 1','Осветлённый'],extraExt:['Снятие наращивания, за прядь','Подъём наращивания, за прядь','Наращивание Light, за прядь'],gift:'При наращивании окрашивание нарощенных прядей в подарок.',
+  menu:'По меню салона от 3.6.2026. Цены в донгах.'},
+ faq:[['Как записаться?','Напишите нам в директ Instagram или оставьте заявку на этой странице. Мы подготовим текст сообщения, вам останется отправить его.'],
+  ['Что входит в комбо?','В каждый комбо входят консультация мастера, стрижка, мытьё и нано-уход, а также основная услуга: завивка, выпрямление, окрашивание, осветление или восстановление.'],
+  ['Чем отличаются Basic, Premium и Elit?','Это три линии материалов: Basic (Япония), Premium (Италия) и Elit (Германия). Premium чаще всего выбирают гости. Мастер поможет выбрать на консультации.'],
+  ['От чего зависит итоговая цена?','От длины волос (S, M, L), выбранной линии и сложности работы. Калькулятор на странице даёт ориентир, точную цену называют после консультации.'],
+  ['Где находится салон?','239 Ngô Gia Tự, Нячанг. Нажмите «Открыть в Google Maps», чтобы построить маршрут.']],
+ reviews:[{n:'eka terina',m:'Местный эксперт · 6 месяцев назад',t:'ходила в салон по рекомендации. все очень понравилось! стилисты профессионалы своего дела плюс очень приятно само отношение в салоне. накормили, напоили. всегда спрашивали все ли хорошо проходит. рекомендую к посещению. цены очень демократичные 🙏 …'},
+  {n:'Ninel Danilova',m:'Местный эксперт · месяц назад',t:'Мне сделали стрижку и укладку, очень довольна. Мастера профессиональны и буду рекомендовать на укладки ездить к ним ♡ …'}]},
+
+en:{nav_services:'Services & prices',nav_why:'About',nav_gallery:'Salon',nav_reviews:'Reviews',nav_contact:'Contact',book:'Book',
+ eyebrow:'Hair salon · Nha Trang',h1:'Hair you will want to show off',
+ lead:'Cuts, colour, perms, restoration and extensions. A consultation with your stylist is included in every combo.',
+ cta_dm:'Book on Instagram',cta_price:'See prices',chip:'5.0 · 676 Google reviews',
+ s_title:'What it costs',s_sub:'Pick a service, a line and your hair length. Your stylist confirms the exact price at the consultation.',
+ f_service:'Service',f_tier:'Product line',f_len:'Hair length',r_label:'Estimated price',r_book:'Book this service',
+ pl_title:'Full price list',w_title:'One network, one standard',
+ w1:'11 Hana Hair salons across Vietnam: Hanoi, Hai Phong, Da Nang, Nha Trang, Saigon, Thu Duc, Binh Duong.',
+ w2:'Average rating on Google Maps from 676 reviews.',w3:'Three product lines to choose from: Japan, Italy, Germany.',
+ g_title:'A bright salon full of living plants',g_sub:'Come and see it. More of our stylists’ work is on Instagram.',g_cap1:'Hana Hair, Nha Trang',g_cap2:'Interior',g_ig:'Before and after, by our stylists',
+ rv_title:'What our guests say',rv_count:'676 reviews on Google Maps',q_title:'Questions',
+ c_title:'Find us',c_addr:'Address',c_hours:'Opening hours',c_hours_v:'Daily, closes at 8:00 pm (per Google Maps)',c_social:'Links',c_map:'Open in Google Maps',
+ f_name:'Your name',f_contact:'Instagram, Zalo, Telegram or phone',f_svc:'What would you like',f_submit:'Prepare my request',
+ f_hint:'We prepare your request text and open the salon’s Instagram chat. You paste it and send.',
+ foot:'© Hana Hair Nha Trang · 239 Ngô Gia Tự',bar_dm:'Message on Instagram',bar_gift:'Gift',
+ p_tag:'For new guests',p_title:'Free consultation and a mini treatment as a gift',p_text:'Leave your name and contact. We prepare a message to the salon’s Instagram chat, where they will book you with a stylist.',
+ p_g1:'Stylist consultation',p_g2:'Mini treatment gift',p_submit:'Get my gift',p_fine:'Gift terms are confirmed when you book.',
+ other:'Other / need a consultation',
+ msg_main:(n,c,s)=>`Hello! My name is ${n}. I would like to book: ${s}. My contacts: ${c}. (request from the website)`,
+ msg_pop:(n,c)=>`Hello! My name is ${n}. I would like the free consultation and the mini treatment gift. My contacts: ${c}. (request from the website)`,
+ h_steps:'Done. Copy the text and send it in the Instagram chat.',h_copy:'Copy text',h_copied:'Copied',h_open:'Open Instagram chat',
+ err:'Please enter your name and a contact.',
+ includes:'Included: consultation, cut, wash, nano treatment',
+ hippie:'Hippie perm and “water wave”: extra 300,000 ₫',
+ lens:{S:'to the chin',M:'to the shoulder blades',L:'below the shoulder blades'},
+ origin:{Japan:'Japan',Italy:'Italy',Germany:'Germany'},best:'Bestseller',
+ combos:{c1:'Perm, straightening or colour',c2:'Bleach and colour',c3:'Hair restoration'},
+ inc:{c1:['Consultation','Cut and wash','Nano treatment'],c2:['Consultation','Bleach and colour','Cut, wash, nano treatment'],c3:['Consultation','Restoration','Cut, wash, nano treatment']},
+ pl:{cuts:'Design cut',extra:'Extra services',ext:'9D extensions, price per strand',
+  cutRows:['Women’s cut and styling','Men’s cut and styling','Bangs cut'],
+  extraRows:['Men’s bleach / colour','Blow-dry and styling','Root volume perm','Root straightening','Bangs perm / thinning','Hair wash','Wash for extensions','Baby light','Bleach for bangs','Balayage surcharge (S / M / L)','Colour removal (S / M / L)','Nano treatment on its own'],
+  cols:['Black 2','Black 1','Bleached'],extraExt:['Extension removal, per strand','Extension lift, per strand','Light extensions, per strand'],gift:'With extensions, colouring of the extension strands is a gift.',
+  menu:'From the salon menu dated 3.6.2026. Prices in dong.'},
+ faq:[['How do I book?','Message us on Instagram or send a request on this page. We prepare the message text and you just send it.'],
+  ['What is in a combo?','Every combo includes a stylist consultation, cut, wash and nano treatment, plus the main service: perm, straightening, colour, bleach or restoration.'],
+  ['What is the difference between Basic, Premium and Elit?','They are three product lines: Basic (Japan), Premium (Italy) and Elit (Germany). Premium is the one guests choose most. Your stylist will help you pick.'],
+  ['What decides the final price?','Hair length (S, M, L), the line you choose and how complex the work is. The calculator gives a guide, and the exact price is confirmed after the consultation.'],
+  ['Where is the salon?','239 Ngô Gia Tự, Nha Trang. Tap “Open in Google Maps” for directions.']],
+ reviews:[{n:'eka terina',m:'Local Guide · 6 months ago',t:'I went to the salon on a recommendation and loved everything! The stylists are real professionals and the atmosphere is very pleasant. They fed us and gave us drinks, and kept asking whether everything was going well. I recommend a visit. Prices are very reasonable 🙏 …'},
+  {n:'Ninel Danilova',m:'Local Guide · a month ago',t:'I had a cut and styling and I am very happy. The stylists are professional, and I will recommend going to them for styling ♡ …'}]},
+
+vi:{nav_services:'Dịch vụ & giá',nav_why:'Về Hana',nav_gallery:'Không gian',nav_reviews:'Đánh giá',nav_contact:'Liên hệ',book:'Đặt lịch',
+ eyebrow:'Salon tóc · Nha Trang',h1:'Mái tóc đáng để khoe',
+ lead:'Cắt, nhuộm, uốn, phục hồi và nối tóc. Mỗi combo đều có buổi tư vấn cùng stylist.',
+ cta_dm:'Đặt lịch qua Instagram',cta_price:'Xem bảng giá',chip:'5,0 · 676 đánh giá trên Google',
+ s_title:'Chi phí dự kiến',s_sub:'Chọn dịch vụ, dòng sản phẩm và độ dài tóc. Stylist sẽ báo giá chính xác khi tư vấn.',
+ f_service:'Dịch vụ',f_tier:'Dòng sản phẩm',f_len:'Độ dài tóc',r_label:'Giá dự kiến',r_book:'Đặt dịch vụ này',
+ pl_title:'Bảng giá đầy đủ',w_title:'Một hệ thống, một chuẩn chất lượng',
+ w1:'11 salon Hana Hair trên khắp Việt Nam: Hà Nội, Hải Phòng, Đà Nẵng, Nha Trang, Sài Gòn, Thủ Đức, Bình Dương.',
+ w2:'Điểm trung bình trên Google Maps từ 676 đánh giá.',w3:'Ba dòng sản phẩm để chọn: Nhật, Ý, Đức.',
+ g_title:'Salon sáng, nhiều cây xanh',g_sub:'Mời bạn ghé xem. Thêm nhiều mẫu tóc của stylist trên Instagram.',g_cap1:'Hana Hair, Nha Trang',g_cap2:'Không gian',g_ig:'Ảnh trước và sau từ stylist',
+ rv_title:'Khách nói gì về Hana',rv_count:'676 đánh giá trên Google Maps',q_title:'Câu hỏi thường gặp',
+ c_title:'Địa chỉ',c_addr:'Địa chỉ',c_hours:'Giờ mở cửa',c_hours_v:'Hằng ngày, đóng cửa lúc 20:00 (theo Google Maps)',c_social:'Liên kết',c_map:'Mở Google Maps',
+ f_name:'Tên của bạn',f_contact:'Instagram, Zalo, Telegram hoặc số điện thoại',f_svc:'Bạn muốn làm gì',f_submit:'Soạn tin đặt lịch',
+ f_hint:'Chúng tôi soạn sẵn nội dung và mở chat Instagram của salon. Bạn chỉ cần dán và gửi.',
+ foot:'© Hana Hair Nha Trang · 239 Ngô Gia Tự',bar_dm:'Nhắn Instagram',bar_gift:'Quà tặng',
+ p_tag:'Dành cho khách mới',p_title:'Tư vấn miễn phí và liệu trình mini làm quà',p_text:'Để lại tên và thông tin liên hệ. Chúng tôi soạn sẵn tin nhắn gửi chat Instagram của salon để được xếp lịch với stylist.',
+ p_g1:'Tư vấn cùng stylist',p_g2:'Tặng liệu trình mini',p_submit:'Nhận quà',p_fine:'Điều kiện quà tặng được xác nhận khi đặt lịch.',
+ other:'Khác / cần tư vấn',
+ msg_main:(n,c,s)=>`Xin chào! Mình tên là ${n}. Mình muốn đặt lịch: ${s}. Liên hệ của mình: ${c}. (đặt từ website)`,
+ msg_pop:(n,c)=>`Xin chào! Mình tên là ${n}. Mình muốn nhận tư vấn miễn phí và liệu trình mini làm quà. Liên hệ của mình: ${c}. (đặt từ website)`,
+ h_steps:'Xong. Hãy sao chép nội dung và gửi vào chat Instagram.',h_copy:'Sao chép',h_copied:'Đã sao chép',h_open:'Mở chat Instagram',
+ err:'Vui lòng nhập tên và thông tin liên hệ.',
+ includes:'Đã gồm: tư vấn, cắt, gội, hấp nano',
+ hippie:'Uốn Hippie / sóng nước: phụ phí 300.000 ₫',
+ lens:{S:'ngang cằm',M:'ngang bả vai',L:'dưới bả vai'},
+ origin:{Japan:'Nhật',Italy:'Ý',Germany:'Đức'},best:'Bán chạy',
+ combos:{c1:'Uốn / Duỗi / Nhuộm',c2:'Tẩy và nhuộm',c3:'Phục hồi tóc'},
+ inc:{c1:['Tư vấn','Cắt và gội','Hấp nano'],c2:['Tư vấn','Tẩy và nhuộm','Cắt, gội, hấp nano'],c3:['Tư vấn','Phục hồi','Cắt, gội, hấp nano']},
+ pl:{cuts:'Cắt thiết kế',extra:'Dịch vụ phụ',ext:'Nối tóc 9D, giá mỗi lọn',
+  cutRows:['Cắt nữ & tạo kiểu','Cắt nam & tạo kiểu','Cắt mái'],
+  extraRows:['Tẩy / nhuộm nam','Sấy / uốn tạo kiểu','Uốn phồng chân','Duỗi phồng chân','Uốn mái / phá mái','Gội','Gội tóc nối','Baby light','Tẩy mái nữ','Phí balayage (S / M / L)','Bóc màu (S / M / L)','Hấp nano (riêng)'],
+  cols:['Tóc đen 2','Tóc đen 1','Tóc tẩy'],extraExt:['Tháo nối, mỗi lọn','Nâng nối, mỗi lọn','Nối light, mỗi lọn'],gift:'Nối tóc tặng nhuộm tóc nối.',
+  menu:'Theo menu salon ngày 3/6/2026. Đơn vị: đồng.'},
+ faq:[['Đặt lịch như thế nào?','Nhắn cho chúng tôi qua Instagram hoặc gửi yêu cầu ngay trên trang này. Chúng tôi soạn sẵn nội dung, bạn chỉ cần gửi.'],
+  ['Combo gồm những gì?','Mỗi combo gồm tư vấn cùng stylist, cắt, gội và hấp nano, cùng dịch vụ chính: uốn, duỗi, nhuộm, tẩy hoặc phục hồi.'],
+  ['Basic, Premium và Elit khác nhau thế nào?','Đó là ba dòng sản phẩm: Basic (Nhật), Premium (Ý) và Elit (Đức). Premium được khách chọn nhiều nhất. Stylist sẽ giúp bạn chọn khi tư vấn.'],
+  ['Giá cuối cùng phụ thuộc vào đâu?','Vào độ dài tóc (S, M, L), dòng sản phẩm và độ phức tạp. Công cụ tính giá chỉ mang tính tham khảo, giá chính xác được báo sau khi tư vấn.'],
+  ['Salon ở đâu?','239 Ngô Gia Tự, Nha Trang. Bấm “Mở Google Maps” để xem đường đi.']],
+ reviews:[{n:'eka terina',m:'Local Guide · 6 tháng trước',t:'Mình đến salon theo lời giới thiệu và rất hài lòng! Các stylist rất chuyên nghiệp, thái độ phục vụ dễ chịu. Salon mời ăn nhẹ, mời nước và luôn hỏi mọi thứ có ổn không. Mình khuyên nên ghé thử. Giá rất phải chăng 🙏 …'},
+  {n:'Ninel Danilova',m:'Local Guide · 1 tháng trước',t:'Mình được cắt và tạo kiểu, rất hài lòng. Các stylist chuyên nghiệp, mình sẽ giới thiệu mọi người đến đây làm tóc ♡ …'}]}
+};
+
+const COMBOS=[
+ {id:'c1',tiers:[{k:'Basic',o:'Japan',p:[700,800,900]},{k:'Premium',o:'Italy',best:1,p:[1000,1100,1200]},{k:'Elit',o:'Germany',p:[1200,1300,1400]}],hippie:1},
+ {id:'c2',tiers:[{k:'Basic',o:'Japan',p:[2100,2500,2900]},{k:'Premium',o:'Italy',best:1,p:[2800,3200,3600]},{k:'Elit',o:'Germany',p:[3600,4000,4400]}]},
+ {id:'c3',tiers:[{k:'Basic',o:'Japan',p:[500,600,700]},{k:'Elit',o:'Italy',best:1,p:[1100,1200,1300]}]}
+];
+const LENS=['S','M','L'];
+const CUT=['200','100','30'];
+const EXTRA=['400–500','50','400','200','150','50–80','70–100','500–1500','500–1000','600 / 700 / 800','800 / 900 / 1000','300'];
+const EXT=[['40 cm',20,25,30],['50 cm',23,30,35],['60 cm',25,35,40]];
+const EXT2=['3','10','50'];
+
+let lang='ru', sel={c:0,t:1,l:1};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const num=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+const vnd=n=>num(n*1000)+' ₫';
+const fk=s=>s.replace(/\d+/g,m=>num(m*1000))+' ₫';
+const L=()=>I[lang];
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+
+function setLang(l){
+  lang=l; document.documentElement.lang=l; store('hana_lang',l);
+  $$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  $$('[data-i18n]').forEach(el=>{const v=L()[el.dataset.i18n]; if(typeof v==='string')el.textContent=v});
+  render();
+}
+function seg(el,items,cur,on){
+  el.innerHTML='';
+  items.forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',i===cur);
+    b.innerHTML=it; b.addEventListener('click',()=>on(i)); el.appendChild(b)});
+}
+function renderCalc(){
+  const t=L(), c=COMBOS[sel.c];
+  if(sel.t>=c.tiers.length) sel.t=c.tiers.length-1;
+  seg($('#segService'),COMBOS.map(x=>t.combos[x.id]),sel.c,i=>{sel.c=i;renderCalc()});
+  seg($('#segTier'),c.tiers.map(x=>`${x.k}${x.best?`<span class="badge">${t.best}</span>`:''}<small>${t.origin[x.o]}</small>`),sel.t,i=>{sel.t=i;renderCalc()});
+  seg($('#segLen'),LENS.map(x=>`${x}<small>${t.lens[x]}</small>`),sel.l,i=>{sel.l=i;renderCalc()});
+  const tier=c.tiers[sel.t];
+  $('#price').textContent=vnd(tier.p[sel.l]);
+  $('#incl').innerHTML=t.inc[c.id].map(x=>`<li>${x}</li>`).join('');
+  $('#rnote').textContent=c.hippie?t.hippie:'';
+  $('#bookThis').dataset.svc=`${t.combos[c.id]}, ${tier.k} (${t.origin[tier.o]}), ${LENS[sel.l]}: ${vnd(tier.p[sel.l])}`;
+}
+function renderPL(){
+  const t=L(),p=t.pl,rows=(names,vals)=>names.map((n,i)=>`<div class="row"><span>${n}</span><span>${fk(vals[i])}</span></div>`).join('');
+  const head=`<tr><th>${lang==='vi'?'Chiều dài':lang==='en'?'Length':'Длина'}</th>${p.cols.map(x=>`<th>${x}</th>`).join('')}</tr>`;
+  const body=EXT.map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(v=>`<td>${vnd(v)}</td>`).join('')}</tr>`).join('');
+  $('#plGrid').innerHTML=`<div><h3>${p.cuts}</h3>${rows(p.cutRows,CUT)}<h3 style="margin-top:26px">${p.extra}</h3>${rows(p.extraRows,EXTRA)}</div>
+   <div><h3>${p.ext}</h3><div class="tbl"><table>${head}${body}</table></div>${rows(p.extraExt,EXT2)}<p class="small">${p.gift}</p><p class="small">${p.menu}</p></div>`;
+}
+function renderReviews(){
+  $('#cards').innerHTML=L().reviews.map(r=>`<blockquote><span class="stars">★★★★★</span><p></p><cite><b></b><span></span></cite></blockquote>`).join('');
+  $$('#cards blockquote').forEach((q,i)=>{const r=L().reviews[i];q.querySelector('p').textContent='“'+r.t+'”';q.querySelector('b').textContent=r.n;q.querySelector('cite span').textContent=r.m+' · Google Maps'});
+}
+function renderFaq(){
+  $('#faqList').innerHTML='';
+  L().faq.forEach(([q,a])=>{const d=document.createElement('details');const s=document.createElement('summary');s.textContent=q;const p=document.createElement('p');p.textContent=a;d.append(s,p);$('#faqList').appendChild(d)});
+}
+function renderSelect(){
+  const t=L(),s=$('#fService'),cur=s.value;s.innerHTML='';
+  COMBOS.forEach(c=>{const o=document.createElement('option');o.value=t.combos[c.id];o.textContent=t.combos[c.id];s.appendChild(o)});
+  const o=document.createElement('option');o.value=t.other;o.textContent=t.other;s.appendChild(o);
+  if(cur)s.value=cur;
+}
+function render(){renderCalc();renderPL();renderReviews();renderFaq();renderSelect()}
+
+/* hand-off: build text, show it with copy + link (no claim that anything was sent) */
+function handoff(box,text){
+  const t=L();box.hidden=false;box.innerHTML='';
+  const p=document.createElement('p');p.className='steps';p.textContent=t.h_steps;
+  const ta=document.createElement('textarea');ta.readOnly=true;ta.value=text;
+  const acts=document.createElement('div');acts.className='acts';
+  const cp=document.createElement('button');cp.type='button';cp.className='btn';cp.textContent=t.h_copy;
+  cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text);cp.textContent=t.h_copied}catch(e){ta.focus();ta.select()}});
+  const a=document.createElement('a');a.className='btn ghost';a.href=DM;a.target='_blank';a.rel='noopener';a.textContent=t.h_open;a.style.color='var(--ink)';
+  acts.append(cp,a);box.append(p,ta,acts);
+}
+function bindForm(form,box,build,fields){
+  form.addEventListener('submit',e=>{e.preventDefault();
+    const n=$(fields[0]).value.trim(),c=$(fields[1]).value.trim();
+    if(!n||!c){box.hidden=false;box.innerHTML='';const p=document.createElement('p');p.className='steps';p.textContent=L().err;box.appendChild(p);return}
+    handoff(box,build(n,c));
+  });
+}
+bindForm($('#leadForm'),$('#handoffMain'),(n,c)=>L().msg_main(n,c,$('#fService').value),['#fName','#fContact']);
+bindForm($('#popForm'),$('#handoffPop'),(n,c)=>L().msg_pop(n,c),['#pName','#pContact']);
+$('#bookThis').addEventListener('click',()=>{const s=$('#fService'),v=$('#bookThis').dataset.svc;
+  const o=document.createElement('option');o.value=v;o.textContent=v;o.dataset.calc='1';$$('#fService option[data-calc]').forEach(x=>x.remove());s.insertBefore(o,s.firstChild);s.value=v});
+
+/* popup: once per session, after 20s, on exit intent or on button */
+const pop=$('#pop');let popShown=false,lastFocus=null;
+function openPop(){if(!pop.hidden)return;popShown=true;lastFocus=document.activeElement;pop.hidden=false;store('hana_pop','1');setTimeout(()=>$('#pName').focus(),50)}
+function closePop(){pop.hidden=true;if(lastFocus)lastFocus.focus()}
+$('#popX').addEventListener('click',closePop);
+pop.addEventListener('click',e=>{if(e.target===pop)closePop()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!pop.hidden)closePop()});
+$$('[data-open-popup]').forEach(b=>b.addEventListener('click',openPop));
+if(!store('hana_pop')){
+  setTimeout(()=>{if(!popShown)openPop()},20000);
+  document.addEventListener('mouseout',e=>{if(!popShown&&!e.relatedTarget&&e.clientY<=0)openPop()});
+}
+
+/* video: respect reduced motion */
+const v=$('#bgVideo');
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.pause();v.removeAttribute('autoplay')}
+v.addEventListener('error',()=>{v.hidden=true;$('#bgPoster').hidden=false});
+
+$$('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let start=store('hana_lang');
+if(!start||!I[start]){const n=(navigator.language||'en').slice(0,2);start=I[n]?n:'en'}
+setLang(start);
+</script>
+
+</body>
+</html>
