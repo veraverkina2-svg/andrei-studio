@@ -298,6 +298,10 @@ ul, ol { padding: 0; list-style: none; }
 .fab svg { width: 21px; height: 21px; flex: none; stroke: #04101a; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 .fab::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--cyan); animation: ring 2.6s ease-out infinite; pointer-events: none; }
 .fab:hover { background: #5DD3FF; }
+.fab-wa { background: #25D366; box-shadow: 0 8px 30px rgba(0, 0, 0, .45), 0 0 28px rgba(37, 211, 102, .45); }
+.fab-wa::after { border-color: #25D366; }
+.fab-wa:hover { background: #4ADE80; }
+.fab-wa svg { fill: #04101a; stroke: none; }
 @keyframes ring { 0% { transform: scale(1); opacity: .7; } 70%, 100% { transform: scale(1.35); opacity: 0; } }
 @media (max-width: 600px) { .fab { padding: 15px; right: 14px; bottom: 14px; } .fab span { display: none; } }
 
@@ -373,7 +377,7 @@ main, .site-footer { position: relative; z-index: 1; }
             <button type="button" data-lang="ru" aria-pressed="false">RU</button>
             <button type="button" data-lang="en" aria-pressed="true">EN</button>
         </div>
-        <a class="btn btn-primary btn-small" href="https://t.me/andrey_digita_ai" target="_blank" rel="noopener" data-ru="Написать">Message me</a>
+        <a class="btn btn-primary btn-small" href="https://t.me/andrei_studio_leads_bot" target="_blank" rel="noopener" data-ru="Оставить заявку">Send a request</a>
     </div>
 </header>
 
@@ -385,9 +389,9 @@ main, .site-footer { position: relative; z-index: 1; }
             <h1 data-ru="Сайты, Telegram-боты, CRM и приложения: быстро и с помощью ИИ.">Websites, Telegram bots, CRM and apps, built fast with AI.</h1>
             <p class="hero-sub" data-ru="Я Андрей. Делаю инструменты, которые приводят клиентов и наводят порядок в заявках. Точная смета до старта, первая версия за 2-3 дня.">I'm Andrei. I build the tools that bring clients in and keep every request organised. You get a fixed quote before we start and a first version in 2-3 days.</p>
             <div class="hero-actions">
-                <a class="btn btn-primary" href="https://t.me/Andrei_Studio_bot" target="_blank" rel="noopener" data-ru="Рассчитать проект в Telegram">Calculate your project in Telegram</a>
+                <a class="btn btn-primary" href="https://t.me/andrei_studio_leads_bot" target="_blank" rel="noopener" data-ru="Оставить заявку в Telegram">Send a request in Telegram</a>
+                <a class="btn btn-ghost js-wa" href="https://wa.me/84775374119" target="_blank" rel="noopener" data-ru="Написать в WhatsApp">Message on WhatsApp</a>
                 <a class="btn btn-ghost" href="#work" data-ru="Смотреть работы">See my work</a>
-                <a class="btn btn-ghost" href="#vpn" data-ru="Скачать VPN">Get the VPN app</a>
             </div>
             <p class="hero-note" data-ru="Здесь пишется код бота, а телефон показывает, как заявка доходит до меня. Так работают мои проекты.">A bot is being written live, and the phone shows how a request reaches me. This is how my projects work.</p>
         </div>
@@ -511,6 +515,7 @@ main, .site-footer { position: relative; z-index: 1; }
                     <a class="btn btn-primary" id="sendTg" href="https://t.me/andrey_digita_ai" target="_blank" rel="noopener" data-ru="Отправить расчёт в Telegram">Send the estimate in Telegram</a>
                     <a class="btn btn-ghost" id="sendWa" href="https://wa.me/84775374119" target="_blank" rel="noopener" data-ru="Отправить в WhatsApp">Send in WhatsApp</a>
                 </div>
+                <p class="sum-foot"><span data-ru="Или оставьте заявку в боте — он соберёт бриф и пришлёт её мне: ">Or send the request in the bot — it collects the brief and passes it to me: </span><a href="https://t.me/andrei_studio_leads_bot" target="_blank" rel="noopener">@andrei_studio_leads_bot</a></p>
                 <p class="sum-foot"><span data-ru="Откроется чат с готовым текстом, останется нажать «отправить». Точная смета фиксируется после короткого ТЗ, аудит воронки в подарок.">A chat opens with the text ready, you only press send. The exact quote is fixed after a short brief, and a funnel audit is free.</span> <a href="https://t.me/Andrei_Studio_bot" target="_blank" rel="noopener" data-ru="Или откройте калькулятор в боте">Or open the calculator in the bot</a></p>
             </aside>
         </div>
@@ -802,10 +807,11 @@ main, .site-footer { position: relative; z-index: 1; }
     <div class="wrap contact-inner">
         <h2 data-ru="Расскажите, что вам нужно.">Tell me what you need.</h2>
         <div class="contact-actions">
-            <a class="btn btn-primary" href="https://t.me/Andrei_Studio_bot" target="_blank" rel="noopener" data-ru="Рассчитать проект">Calculate your project</a>
-            <a class="btn btn-ghost" href="https://t.me/andrey_digita_ai" target="_blank" rel="noopener" data-ru="Написать в Telegram">Message me on Telegram</a>
-            <a class="btn btn-ghost" href="https://wa.me/84775374119" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-primary" href="https://t.me/andrei_studio_leads_bot" target="_blank" rel="noopener" data-ru="Оставить заявку в Telegram">Send a request in Telegram</a>
+            <a class="btn btn-ghost js-wa" href="https://wa.me/84775374119" target="_blank" rel="noopener" data-ru="Написать в WhatsApp">Message on WhatsApp</a>
+            <a class="btn btn-ghost" href="#calc" data-ru="Рассчитать стоимость">Calculate the price</a>
         </div>
+        <p class="sum-foot"><span data-ru="Или напишите Андрею лично: ">Or message Andrei directly: </span><a href="https://t.me/andrey_digita_ai" target="_blank" rel="noopener">@andrey_digita_ai</a></p>
     </div>
 </section>
 
@@ -815,7 +821,7 @@ main, .site-footer { position: relative; z-index: 1; }
     <div class="wrap" data-ru="© 2026 Andrei Studio. Работаю удалённо, UTC+7.">© 2026 Andrei Studio. Working remotely, UTC+7.</div>
 </footer>
 
-<a class="fab" href="https://t.me/andrey_digita_ai" target="_blank" rel="noopener" aria-label="Message me on Telegram" data-ru-label="Написать в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3 2.5 10.5l6.5 2.5 2.5 7 3.2-5.2z"/><path d="M9 13l12.5-10"/></svg><span data-ru="Написать">Message me</span></a>
+<a class="fab fab-wa js-wa" href="https://wa.me/84775374119" target="_blank" rel="noopener" aria-label="Message on WhatsApp" data-ru-label="Написать в WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L0 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.41Z"/></svg><span data-ru="Написать в WhatsApp">Message on WhatsApp</span></a>
 
 <script>
 (function () {
@@ -833,6 +839,19 @@ main, .site-footer { position: relative; z-index: 1; }
     var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var lang = "en";
     var hooks = [];
+
+    /* ---------------- whatsapp prefill ---------------- */
+    var WA_BASE = "https://wa.me/84775374119";
+    var WA_TEXT = {
+        ru: "Здравствуйте! Пишу с сайта andrei-studio.pages.dev. Нужно: ",
+        en: "Hi! I'm writing from andrei-studio.pages.dev. I need: "
+    };
+    hooks.push(function () {
+        var text = WA_TEXT[lang] || WA_TEXT.en;
+        [].slice.call(document.querySelectorAll(".js-wa")).forEach(function (a) {
+            a.href = WA_BASE + "?text=" + encodeURIComponent(text);
+        });
+    });
 
     /* ---------------- language ---------------- */
     var TITLES = { en: "Andrei Studio", ru: "Andrei Studio" };
